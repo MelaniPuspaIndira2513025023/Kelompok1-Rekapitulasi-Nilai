@@ -4,8 +4,8 @@ Aplikasi web untuk membantu **guru mata pelajaran** mengisi nilai dan **wali kel
 
 ## Pengguna Sistem
 
-| **Wali Kelas** | Dasbor kelas, nilai non-akademik, rekap dan peringkat, kunci nilai akhir, ekspor, data master (siswa, mapel, guru), pengaturan bobot |
-| **Guru Mata Pelajaran** | Dasbor mapel dan input nilai akademik **hanya untuk mapel yang ditugaskan kepadanya** |
+| **Wali Kelas** = Dasbor kelas, nilai non-akademik, rekap dan peringkat, kunci nilai akhir, ekspor, data master (siswa, mapel, guru), pengaturan bobot |
+| **Guru Mata Pelajaran** = Dasbor mapel dan input nilai akademik **hanya untuk mapel yang ditugaskan kepadanya** |
 
 ## Fitur
 
@@ -28,12 +28,12 @@ Aplikasi web untuk membantu **guru mata pelajaran** mengisi nilai dan **wali kel
 
 ## Teknologi
 
-| Bahasa sisi server | PHP 8 (PDO) |
-| Basis data | MySQL / MariaDB |
-| Antarmuka | HTML5, CSS3, JavaScript |
-| Sistem grid | Bootstrap 5.3.3 (modul grid saja) |
-| Font | Inter (Google Fonts) |
-| Desain | Wireframe Figma "SmartRecap" |
+| Bahasa sisi server = PHP 8 (PDO) |
+| Basis data = MySQL / MariaDB |
+| Antarmuka = HTML, CSS, JavaScript |
+| Sistem grid = Bootstrap 5.3.3 (modul grid saja) |
+| Font = Inter (Google Fonts) |
+| Desain = Figma "SmartRecap" |
 
 ## Petunjuk Penggunaan
 
